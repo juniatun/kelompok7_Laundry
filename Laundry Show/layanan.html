@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="assets/logo.svg">
+  <title>Layanan dan Promo - CuciKiloan</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{navy:'#172d52',brand:'#245ca9',line:'#e4ebf3',muted:'#718096'},fontFamily:{inter:['Inter','Arial','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <style>*{box-sizing:border-box}a{color:inherit;text-decoration:none}button,input,select{font:inherit}</style>
+</head>
+<body class="m-0 font-inter text-navy bg-[#f4f7fb]">
+<header class="h-16 px-[34px] bg-white border-0 border-b border-solid border-line flex items-center justify-between gap-6 max-[600px]:h-auto max-[600px]:min-h-[60px] max-[600px]:flex-wrap max-[600px]:px-4 max-[600px]:py-3"><a class="font-bold text-lg text-navy" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30" class="align-middle mr-2">CuciKiloan</a><nav class="flex gap-6 text-[#4b5d75] text-[13px] max-[600px]:order-3 max-[600px]:w-full max-[600px]:justify-between max-[600px]:gap-2 max-[600px]:text-[11px] [&_a:hover]:text-brand [&_a:hover]:font-bold"><a href="index.html">Beranda</a><a class="text-brand font-bold" href="layanan.html">Layanan</a><a href="#promo">Promo</a><a href="#kontak">Kontak</a></nav><a class="inline-flex justify-center items-center px-5 py-[11px] border-0 rounded-[7px] bg-brand hover:bg-[#194c91] text-white text-[13px] cursor-pointer" href="login.html">Login</a></header>
+<main class="max-w-[1220px] mx-auto my-7 px-6 pb-[50px] max-[600px]:px-3.5 max-[600px]:pb-[30px] max-[600px]:mt-4">
+  <h1 class="mt-7 mb-5 text-[23px] font-semibold">Layanan dan Promo</h1>
+  <div class="grid grid-cols-[1.35fr_.9fr] max-[850px]:grid-cols-1 gap-[34px] items-start">
+    <section>
+      <!-- VIDEO PROMO -->
+      <div class="h-[245px] overflow-hidden rounded-[13px] bg-[#e3efff] [&_video]:w-full [&_video]:h-full [&_video]:block [&_video]:object-cover">
+        <video autoplay muted loop playsinline controls>
+          <source src="assets/promo.mp4" type="video/mp4">
+          Browser Anda tidak mendukung video.
+        </video>
+      </div>
+
+      <div class="grid grid-cols-2 max-[600px]:grid-cols-1 gap-4 my-4" id="promo">
+        <article class="min-h-[95px] rounded-xl border border-solid border-line p-4 [&_h3]:m-0 [&_h3]:mb-[5px] [&_h3]:text-[15px] [&_p]:m-0 [&_p]:text-muted [&_p]:text-xs bg-white"><h3>Cuci setrika</h3><p>Cuci bersih, setrika rapi, dan wangi.<br>Rp9.000 / kg, estimasi 24 jam</p></article>
+        <article class="min-h-[95px] rounded-xl border border-solid border-line p-4 [&_h3]:m-0 [&_h3]:mb-[5px] [&_h3]:text-[15px] [&_p]:m-0 [&_p]:text-muted [&_p]:text-xs bg-[#fff5d9]"><h3>Promo bulan ini</h3><p>Diskon 20% pelanggan baru, otomatis dihitung dari No. HP</p></article>
+      </div>
+
+      <details class="min-h-[95px] rounded-xl border border-solid border-line p-4 [&_h3]:m-0 [&_h3]:mb-[5px] [&_h3]:text-[15px] [&_p]:m-0 [&_p]:text-muted [&_p]:text-xs bg-[#fff5d9] !min-h-0 mb-4 [&_p]:!mt-2.5 [&_p]:leading-[1.8]" id="detailPromo" >
+        <summary><strong>Lihat detail promo</strong></summary>
+        <p >Diskon 20% untuk pesanan pertama (dicek dari No. HP).<br>Antar jemput gratis.<br>Diskon dihitung otomatis saat pesanan dikirim.</p>
+        <a class="inline-flex justify-center items-center px-5 py-[11px] border-0 rounded-[7px] bg-brand hover:bg-[#194c91] text-white text-[13px] cursor-pointer mt-2.5" href="#pesan" >Pakai promo</a>
+      </details>
+
+      <!-- BANNER PROMO -->
+      <div class="overflow-hidden rounded-xl bg-[#e2f4f0] [&_img]:w-full [&_img]:h-auto [&_img]:block">
+        <img src="/laundry-website/banner.jpg" alt="Banner promo laundry" onerror="this.onerror=null;this.src='assets/banner-promo.jpg'">
+      </div>
+    </section>
+    <section class="bg-white p-[22px] border border-solid border-line rounded-[13px] [&_h2]:m-0 [&_h2]:mb-4 [&_h2]:text-[21px]" id="pesan">
+      <h2>Form Pemesanan</h2>
+      <form id="formOrder">
+        <div class="mb-3.5 [&_label]:block [&_label]:mb-[7px] [&_label]:text-xs [&_label]:text-[#34445b] [&_input]:w-full [&_input]:h-[42px] [&_select]:w-full [&_select]:h-[42px] [&_input]:border [&_select]:border [&_input]:border-solid [&_select]:border-solid [&_input]:border-[#d8e0e9] [&_select]:border-[#d8e0e9] [&_input]:rounded-[7px] [&_select]:rounded-[7px] [&_input]:px-3 [&_select]:px-3 [&_input]:bg-[#fbfcfe] [&_select]:bg-[#fbfcfe] [&_input]:text-navy [&_select]:text-navy [&_input]:outline-none [&_select]:outline-none [&_input:focus]:border-[#159ee8] [&_select:focus]:border-[#159ee8]"><label for="nama">Nama</label><input id="nama" required placeholder="Masukkan nama lengkap"></div>
+        <div class="mb-3.5 [&_label]:block [&_label]:mb-[7px] [&_label]:text-xs [&_label]:text-[#34445b] [&_input]:w-full [&_input]:h-[42px] [&_select]:w-full [&_select]:h-[42px] [&_input]:border [&_select]:border [&_input]:border-solid [&_select]:border-solid [&_input]:border-[#d8e0e9] [&_select]:border-[#d8e0e9] [&_input]:rounded-[7px] [&_select]:rounded-[7px] [&_input]:px-3 [&_select]:px-3 [&_input]:bg-[#fbfcfe] [&_select]:bg-[#fbfcfe] [&_input]:text-navy [&_select]:text-navy [&_input]:outline-none [&_select]:outline-none [&_input:focus]:border-[#159ee8] [&_select:focus]:border-[#159ee8]"><label for="nohp">No.HP</label><input id="nohp" required type="tel" placeholder="Contoh: 08xxxxxxxxxx"></div>
+        <div class="mb-3.5 [&_label]:block [&_label]:mb-[7px] [&_label]:text-xs [&_label]:text-[#34445b] [&_input]:w-full [&_input]:h-[42px] [&_select]:w-full [&_select]:h-[42px] [&_input]:border [&_select]:border [&_input]:border-solid [&_select]:border-solid [&_input]:border-[#d8e0e9] [&_select]:border-[#d8e0e9] [&_input]:rounded-[7px] [&_select]:rounded-[7px] [&_input]:px-3 [&_select]:px-3 [&_input]:bg-[#fbfcfe] [&_select]:bg-[#fbfcfe] [&_input]:text-navy [&_select]:text-navy [&_input]:outline-none [&_select]:outline-none [&_input:focus]:border-[#159ee8] [&_select:focus]:border-[#159ee8]"><label for="jenis">Jenis Layanan</label><select id="jenis" required><option value="">Pilih jenis layanan</option><option>Cuci Kiloan</option><option>Cuci Setrika</option><option>Dry Clean</option><option>Express</option></select></div>
+        <div class="grid grid-cols-2 max-[600px]:grid-cols-1 gap-3.5"><div class="mb-3.5 [&_label]:block [&_label]:mb-[7px] [&_label]:text-xs [&_label]:text-[#34445b] [&_input]:w-full [&_input]:h-[42px] [&_select]:w-full [&_select]:h-[42px] [&_input]:border [&_select]:border [&_input]:border-solid [&_select]:border-solid [&_input]:border-[#d8e0e9] [&_select]:border-[#d8e0e9] [&_input]:rounded-[7px] [&_select]:rounded-[7px] [&_input]:px-3 [&_select]:px-3 [&_input]:bg-[#fbfcfe] [&_select]:bg-[#fbfcfe] [&_input]:text-navy [&_select]:text-navy [&_input]:outline-none [&_select]:outline-none [&_input:focus]:border-[#159ee8] [&_select:focus]:border-[#159ee8]"><label for="beratKg">Berat (Kg)</label><input id="beratKg" type="number" min="1" step="any" required placeholder="Masukkan berat"></div><div class="mb-3.5 [&_label]:block [&_label]:mb-[7px] [&_label]:text-xs [&_label]:text-[#34445b] [&_input]:w-full [&_input]:h-[42px] [&_select]:w-full [&_select]:h-[42px] [&_input]:border [&_select]:border [&_input]:border-solid [&_select]:border-solid [&_input]:border-[#d8e0e9] [&_select]:border-[#d8e0e9] [&_input]:rounded-[7px] [&_select]:rounded-[7px] [&_input]:px-3 [&_select]:px-3 [&_input]:bg-[#fbfcfe] [&_select]:bg-[#fbfcfe] [&_input]:text-navy [&_select]:text-navy [&_input]:outline-none [&_select]:outline-none [&_input:focus]:border-[#159ee8] [&_select:focus]:border-[#159ee8]"><label for="tglJemput">Tanggal jemput</label><input id="tglJemput" type="date" required></div></div>
+        <button class="inline-flex justify-center items-center px-5 py-[11px] border-0 rounded-[7px] bg-brand hover:bg-[#194c91] text-white text-[13px] cursor-pointer w-full" type="submit">Kirim pesanan</button>
+      </form>
+      <p class="border-0 border-t border-solid border-line mt-4 pt-3.5 text-muted text-[11px]">Periksa kembali detail sebelum mengirim pesanan.</p>
+      <h3>Pesanan anda</h3>
+      <div class="overflow-x-auto bg-white border border-solid border-line rounded-[10px] [&_table]:w-full [&_table]:border-collapse [&_table]:text-xs [&_th]:px-2.5 [&_th]:py-3 [&_td]:px-2.5 [&_td]:py-3 [&_th]:text-left [&_td]:text-left [&_th]:whitespace-nowrap [&_td]:whitespace-nowrap [&_th]:bg-[#eaf2ff] [&_th]:font-semibold [&_td]:border-0 [&_td]:border-b [&_td]:border-solid [&_td]:border-[#edf1f5]"><table>
+        <thead><tr><th>Kode</th><th>Layanan</th><th>Berat</th><th>Total</th><th>Status</th></tr></thead>
+        <tbody id="pesananSaya"></tbody>
+      </table></div>
+    </section>
+  </div>
+  <section id="kontak" class="mt-7 bg-white p-[22px] border border-solid border-line rounded-[13px] [&_h2]:m-0 [&_h2]:mb-4 [&_h2]:text-[21px]" >
+    <h2>Kontak</h2>
+    <p>WhatsApp: <a href="https://wa.me/6281234567890" target="_blank">0812-3456-7890</a></p>
+    <p>Email: <a href="mailto:halo@cucikiloan.com">halo@cucikiloan.com</a></p>
+    <p>Alamat: Jl. Margonda no.1 </p>
+    <p>Jam buka: setiap hari, 08.00 - 21.00</p>
+  </section>
+</main>
+<script src="data-awal.js"></script><script src="sync.js"></script><script src="order.js"></script>
+</body>
+</html>

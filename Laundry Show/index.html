@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" href="assets/logo.svg">
+  <title>CuciKiloan - Laundry</title><script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{navy:'#172d52',brand:'#245ca9',line:'#e4ebf3',muted:'#718096'},fontFamily:{inter:['Inter','Arial','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <style>*{box-sizing:border-box}a{color:inherit;text-decoration:none}button,input,select{font:inherit}</style></head>
+<body class="m-0 font-inter text-navy bg-[#f4f7fb]">
+<header class="h-16 px-[34px] bg-white border-0 border-b border-solid border-line flex items-center justify-between gap-6 max-[600px]:h-auto max-[600px]:min-h-[60px] max-[600px]:flex-wrap max-[600px]:px-4 max-[600px]:py-3">
+  <a class="font-bold text-lg text-navy" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30" class="align-middle mr-2">CuciKiloan</a>
+  <nav class="flex gap-6 text-[#4b5d75] text-[13px] max-[600px]:order-3 max-[600px]:w-full max-[600px]:justify-between max-[600px]:gap-2 max-[600px]:text-[11px] [&_a:hover]:text-brand [&_a:hover]:font-bold"><a class="text-brand font-bold" href="index.html">Beranda</a><a href="layanan.html">Layanan</a><a href="layanan.html#promo">Promo</a><a href="layanan.html#kontak">Kontak</a></nav>
+  <a class="inline-flex justify-center items-center px-5 py-[11px] border-0 rounded-[7px] bg-brand hover:bg-[#194c91] text-white text-[13px] cursor-pointer" href="login.html">Login</a>
+</header>
+<main class="max-w-[1220px] mx-auto my-7 px-6 pb-[50px] max-[600px]:px-3.5 max-[600px]:pb-[30px] max-[600px]:mt-4">
+  <section class="grid grid-cols-[1.2fr_.8fr] max-[850px]:grid-cols-1 items-center gap-[30px] min-h-[285px] px-9 py-[30px] max-[600px]:px-5 max-[600px]:py-6 rounded-[14px] bg-[#e4f0ff]">
+    <div><div class="text-brand uppercase text-[11px] font-extrabold tracking-[1px]">Layanan Laundry</div><h1 class="mt-2.5 mb-2 max-w-[520px] text-[clamp(30px,4vw,43px)] leading-[1.15]">Cucian bersih,<br>waktu anda kembali</h1><p class="text-[#68788e] m-0 mb-[22px] text-[15px]">Antar jemput gratis, selesai 24 jam</p><a class="inline-flex justify-center items-center px-5 py-[11px] border-0 rounded-[7px] bg-brand hover:bg-[#194c91] text-white text-[13px] cursor-pointer" href="layanan.html#pesan">Pesan Sekarang</a></div>
+    <div class="min-h-[205px] max-[850px]:min-h-[150px] rounded-xl bg-[#d5e8ff] grid place-items-center text-center text-brand text-[58px] [&_span]:block [&_span]:text-lg [&_span]:font-extrabold">🧺<span>Cuci Kiloan</span></div>
+  </section>
+  <section class="mt-7 rounded-xl bg-white border border-solid border-line p-5" aria-label="Promo pilihan">
+    <div class="flex items-center justify-between gap-3 mb-4"><div><p class="m-0 text-brand text-xs font-bold uppercase tracking-wider">Promo CuciKiloan</p><h2 class="m-0 mt-1 text-xl">Lebih hemat, cucian tetap bersih</h2></div><div class="flex gap-2"><button type="button" id="slidePrev" aria-label="Promo sebelumnya" class="rounded-lg border border-solid border-line px-3 py-2">‹</button><button type="button" id="slideNext" aria-label="Promo berikutnya" class="rounded-lg bg-brand text-white px-3 py-2">›</button></div></div>
+    <div id="promoCarousel" class="grid grid-cols-3 max-[700px]:grid-cols-1 gap-3" aria-live="polite">
+      <article class="rounded-xl bg-[#e4f0ff] p-5"><div class="text-3xl mb-2">🎉</div><h3 class="m-0 text-lg">Diskon 20%</h3><p class="mb-0 mt-2 text-sm">Untuk pelanggan baru pada pesanan pertama.</p></article>
+      <article class="rounded-xl bg-[#e5f5f1] p-5"><div class="text-3xl mb-2">🚚</div><h3 class="m-0 text-lg">Antar jemput gratis</h3><p class="mb-0 mt-2 text-sm">Lebih praktis, cucian dijemput dari lokasi Anda.</p></article>
+      <article class="rounded-xl bg-[#fff5d9] p-5"><div class="text-3xl mb-2">⚡</div><h3 class="m-0 text-lg">Layanan express</h3><p class="mb-0 mt-2 text-sm">Pilihan layanan cepat untuk kebutuhan mendesak.</p></article>
+    </div>
+  </section>
+  <h2 class="mt-[34px] mb-4 text-[23px]">Pilihan layanan</h2>
+  <section class="grid grid-cols-4 max-[850px]:grid-cols-2 gap-[18px] max-[600px]:gap-2.5">
+    <article class="bg-white border border-solid border-line rounded-xl p-3 [&_h3]:mt-3.5 [&_h3]:mx-1 [&_h3]:mb-[5px] [&_h3]:text-[15px]"><div class="h-[125px] max-[600px]:h-[100px] rounded-[9px] grid place-items-center text-5xl bg-[#e5f1ff]">🧺</div><h3>Cuci Kiloan</h3><p class="mt-0 mx-1 mb-[5px] text-brand text-[13px] font-semibold">Rp7.000 / kg</p></article>
+    <article class="bg-white border border-solid border-line rounded-xl p-3 [&_h3]:mt-3.5 [&_h3]:mx-1 [&_h3]:mb-[5px] [&_h3]:text-[15px]"><div class="h-[125px] max-[600px]:h-[100px] rounded-[9px] grid place-items-center text-5xl bg-[#e5f5f1]">🧼</div><h3>Cuci Setrika</h3><p class="mt-0 mx-1 mb-[5px] text-brand text-[13px] font-semibold">Rp9.000 / kg</p></article>
+    <article class="bg-white border border-solid border-line rounded-xl p-3 [&_h3]:mt-3.5 [&_h3]:mx-1 [&_h3]:mb-[5px] [&_h3]:text-[15px]"><div class="h-[125px] max-[600px]:h-[100px] rounded-[9px] grid place-items-center text-5xl bg-[#eaf0fc]">👔</div><h3>Dry Clean</h3><p class="mt-0 mx-1 mb-[5px] text-brand text-[13px] font-semibold">Rp25.000 / item</p></article>
+    <article class="bg-white border border-solid border-line rounded-xl p-3 [&_h3]:mt-3.5 [&_h3]:mx-1 [&_h3]:mb-[5px] [&_h3]:text-[15px]"><div class="h-[125px] max-[600px]:h-[100px] rounded-[9px] grid place-items-center text-5xl bg-[#fff5d9]">⏱️</div><h3>Express</h3><p class="mt-0 mx-1 mb-[5px] text-brand text-[13px] font-semibold">Rp20.000 / kg</p></article>
+  </section>
+</main>
+<script src="beranda.js"></script>
+</body></html>
